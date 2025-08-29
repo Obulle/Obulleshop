@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p1",
+    "name": "Obulle savon liquide Citron 500mL",
+    "price": 100,00 da,
+    "category": "hygiene",
+    "image": "assets/osavonl500MLC.PNG",
+    "tags": [
+      "Citron",
+      "fresh",
+      "Hygiene"
+    ],
+    "pop": 9,
+    "description": "Citron intense, hit frais. nettoie & adoucit."
+  },
+  {
+    "id": "p2",
+    "name": "Obulle lave sol roses 1L",
+    "price": 150,
+    "category": "Détergents",
+    "image": "assets/olavs1LR.PNG.jpg",
+    "tags": [
+      "maison",
+      "nettoyage"
+    ],
+    "pop": 7,
+    "description": "Nettoyage efficace sols . Parfum roses."
+  },
+  {
+    "id": "p3",
+    "name": "Obulle eau de javel",
+    "price": 100,
+    "category": "Détergents",
+    "image": "assets/ojavel950.PNG",
+    "tags": [
+      "maison",
+      "nettoyage"
+    ],
+    "pop": 8,
+    "description": "Nettoyage surfaces. Désinfecte et élimine 99,99% des microbes."
+  }
+]

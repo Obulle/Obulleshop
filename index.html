@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma Boutique — Vente en ligne</title>
+  <meta name="description" content="Boutique en ligne — produits, e-liquides, cosmétiques, détergents et plus.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row space-between center">
+      <div class="brand">
+        <a href="./" class="logo">Ma<span>Boutique</span></a>
+      </div>
+      <nav class="nav">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#contact">Contact</a>
+        <a href="#" id="open-cart" class="cart-link" aria-label="Ouvrir le panier">🛒 <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Vendez en ligne, encaissez à la livraison</h1>
+      <p>Site rapide, simple et sans frais. Partagez le lien, recevez des commandes par WhatsApp, livrez partout.</p>
+      <a class="btn primary" href="#catalogue">Voir les produits</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="catalogue" class="catalogue">
+      <div class="filters row wrap gap">
+        <input type="search" id="search" placeholder="Rechercher un produit…">
+        <select id="category">
+          <option value="">Toutes catégories</option>
+        </select>
+        <select id="sort">
+          <option value="pop">Tri: Populaires</option>
+          <option value="price-asc">Prix: croissant</option>
+          <option value="price-desc">Prix: décroissant</option>
+          <option value="name">Nom</option>
+        </select>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Besoin d’aide ou de commande spéciale ?</p>
+      <ul>
+        <li>WhatsApp: <a id="wa-link" target="_blank" rel="noreferrer">Écrire sur WhatsApp</a></li>
+        <li>Email: <a id="email-link" href="#">Envoyer un email</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row space-between wrap">
+      <p>© <span id="year"></span> Ma Boutique — Tous droits réservés.</p>
+      <p class="muted">Propulsé par un site statique — hébergeable gratuitement (GitHub Pages / Netlify).</p>
+    </div>
+  </footer>
+
+  <!-- Panier / Checkout Drawer -->
+  <aside id="cart" class="cart" aria-hidden="true">
+    <div class="cart-header row space-between center">
+      <h3>Votre panier</h3>
+      <button id="close-cart" class="icon-btn" aria-label="Fermer le panier">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-summary">
+      <div class="row space-between"><span>Sous-total</span><strong id="subtotal">0 DA</strong></div>
+      <div class="row space-between"><span>Livraison</span>
+        <select id="shipping">
+          <option value="0">À définir (0 DA)</option>
+          <option value="200">Local (200 DA)</option>
+          <option value="600">National (600 DA)</option>
+        </select>
+      </div>
+      <div class="row space-between total"><span>Total</span><strong id="total">0 DA</strong></div>
+    </div>
+    <details class="checkout">
+      <summary>Informations de livraison</summary>
+      <form id="checkout-form">
+        <label>Nom & Prénom<input required name="name" type="text" placeholder="Votre nom"></label>
+        <label>Téléphone<input required name="phone" type="tel" placeholder="+213 ..."></label>
+        <label>Wilaya
+          <select name="wilaya" required id="wilaya"></select>
+        </label>
+        <label>Adresse complète<textarea required name="address" rows="2" placeholder="Rue, Commune, Daira…"></textarea></label>
+        <label>Mode de paiement
+          <select name="payment" required>
+            <option value="cod">Paiement à la livraison</option>
+            <option value="virement">Virement / CCP</option>
+          </select>
+        </label>
+        <button type="submit" class="btn primary full">Commander par WhatsApp</button>
+      </form>
+    </details>
+  </aside>
+  <div id="cart-backdrop" class="backdrop" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
